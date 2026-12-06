@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-07 | [Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)](https://cn.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg) 
+
 2026-12-06 | [Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg) 
 
 2026-12-04 | [Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg) 
