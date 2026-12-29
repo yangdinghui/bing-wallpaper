@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-29 | [Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)](https://cn.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg) 
+
 2026-12-28 | [Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)](https://cn.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg) 
 
 2026-12-26 | [Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)](https://cn.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg) 
